@@ -46,6 +46,13 @@ the legislation topic model; the starting model does not influence results and t
 is the same. 
 
 
+## Main Findings
+The generated topics suggest that respondents do consider the mechanism used in a Court curbing proposal 
+when evaluating their support for it. The constitutional amendment open-ended responses discuss the constitution
+and an amendment, whereas discussion of amendment is absent in the ordinary legislation treatment. 
+Suprisingly, the ... analysis suggests that the word Constitution is 
+
+
 
 
 
