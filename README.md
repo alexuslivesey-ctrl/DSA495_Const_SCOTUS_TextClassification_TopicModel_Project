@@ -10,7 +10,8 @@ constitutional amendment and ordinary legislation. Each treatment asked the same
 
 ## Repository Structure
 - Google Colab Folder: This folder includes the code for the two topic models required for the present analysis. 
-- Data Folder: This folder contains the two CSV files required for the present analysis. 
+- Data Folder: This folder contains the two CSV files required for the present analysis. This folder also
+  includes the preprocessing and data collection code.  
 - Topic Brief: This file was the project's origin and brainstorming. It can be used to identify how the project has evolved. 
 - README.md: This document contains rerun instructions and an analysis guide. 
 
