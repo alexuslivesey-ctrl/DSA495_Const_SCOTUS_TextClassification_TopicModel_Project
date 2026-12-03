@@ -49,16 +49,18 @@ is the same.
 ## Main Findings
 The generated topics suggest that respondents do consider the mechanism used in a Court curbing proposal 
 when evaluating their support for it. The constitutional amendment open-ended responses discuss the constitution
-and an amendment, whereas discussion of amendment is absent in the ordinary legislation treatment. 
-Suprisingly, the ... analysis suggests that the word Constitution is 
-
-
-
-
+and an amendment, whereas discussion of amendment is absent in the ordinary legislation treatment. Notably, the 
+constitutional amendment treatment responses generate two distinct topics related to the Constitution. One
+regarding constitutional change and another regarding amendments. Surprisingly, the c-TF-IDF analysis suggests that 
+the word Constitution is not significantly important in the topic. The c-TF-IDF complicates 
+the findings of the generated topics. 
 
 
 
 ## AI Use Statement 
--  Umap
--  stop words
--  keywords do not overlap on bar chart
+I used AI in this analysis to write code to generate the UMAP projection. After AI was used, 
+I went to the DSA495 past Google Colab notebooks and checked the code against course-generated
+code that created a scatter plot to verify accuracy. AI was also used to ensure
+the keywords do not overlap on the bar chart visualization for readability.
+
+AI was not used for this document, the project poster or the topic brief. 
